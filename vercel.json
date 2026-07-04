@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "api/ask.py": {
+      "maxDuration": 30
+    }
+  },
+  "rewrites": [
+    { "source": "/api/ask", "destination": "/api/ask.py" }
+  ]
+}
