@@ -25,7 +25,7 @@ data is a small, isolated change — see "Going live with real data" below.
 ## Run locally
 
 ```bash
-pip install -r requirements.txt
+pip install anthropic==0.40.0
 export ANTHROPIC_API_KEY=sk-ant-...
 npx vercel dev
 ```
